@@ -121,14 +121,14 @@ export default function About() {
                                 <Link href="/" onClick={() => setIsNavOpen(false)} className="text-[#7A6960] font-medium text-lg hover:text-[#4A3623] transition-colors">
                                     Home
                                 </Link>
-                                <Link href="/about" onClick={() => setIsNavOpen(false)} className="text-[#4A3623] font-medium text-lg">
+                                <Link href="/about" onClick={() => setIsNavOpen(false)} className="text-[#7A6960] font-medium text-lg hover:text-[#4A3623] transition-colors">
                                     About
-                                </Link>
-                                <Link href="/portfolio" onClick={() => setIsNavOpen(false)} className="bg-[#4A3623] text-[#FAF9F6] px-6 py-3 rounded-xl text-center font-semibold flex items-center justify-center gap-2">
-                                    Portfolio <ArrowUpRight size={18} />
                                 </Link>
                                 <Link href="/contact" onClick={() => setIsNavOpen(false)} className="text-[#7A6960] font-medium text-lg hover:text-[#4A3623] transition-colors">
                                     Contact
+                                </Link>
+                                <Link href="/portfolio" onClick={() => setIsNavOpen(false)} className="bg-[#4A3623] text-[#FAF9F6] px-6 py-3 rounded-xl font-semibold flex items-center gap-2">
+                                    Portfolio <ArrowRight size={18} />
                                 </Link>
                             </motion.div>
                         )}

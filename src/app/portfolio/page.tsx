@@ -328,13 +328,13 @@ export default function Portfolio() {
                                     About
                                 </Link>
 
-                                {/* Outlined Active State for Mobile */}
-                                <Link href="/portfolio" onClick={() => setIsNavOpen(false)} className="bg-transparent border-2 border-[#4A3623] text-[#4A3623] px-6 py-3 rounded-xl text-center font-bold flex items-center justify-center gap-2">
-                                    Portfolio <ArrowRight size={18} />
-                                </Link>
-
                                 <Link href="/contact" onClick={() => setIsNavOpen(false)} className="text-[#7A6960] font-medium text-lg hover:text-[#4A3623] transition-colors">
                                     Contact
+                                </Link>
+
+                                {/* Outlined Active State for Mobile */}
+                                <Link href="/portfolio" onClick={() => setIsNavOpen(false)} className="bg-transparent border-2 border-[#4A3623] text-[#4A3623] px-6 py-3 rounded-xl font-bold flex items-center gap-2">
+                                    Portfolio <ArrowRight size={18} />
                                 </Link>
                             </motion.div>
                         )}
