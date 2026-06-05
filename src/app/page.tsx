@@ -259,7 +259,7 @@ export default function Home() {
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }}
               className="mt-6 text-lg text-[#7A6960] max-w-md font-light leading-relaxed"
             >
-              I'm Eleojo Arawa — a developer, designer, and illustrator. I create websites, interfaces, and visual experiences that are simple to use, visually engaging, and built with purpose.
+              I'm Eleojo Arawa, a developer, designer, and illustrator. I create websites, interfaces, and visual experiences that are simple to use, visually engaging, and built with purpose.
             </motion.p>
 
             <motion.div

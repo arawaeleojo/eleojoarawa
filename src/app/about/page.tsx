@@ -161,7 +161,7 @@ export default function About() {
                     <div className="flex flex-col items-start text-left justify-center w-full max-w-xl relative z-20">
                         <motion.span initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} className="text-xs tracking-widest uppercase font-semibold text-[#7A6960] mb-6">About Me</motion.span>
                         <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} className="text-4xl md:text-5xl lg:text-[3.5rem] xl:text-[4rem] font-bold tracking-tighter text-[#4A3623] leading-[1.1] w-full">
-                            Curious about people, ideas, and how things work.
+                                Driven by Curiosity and Impact.
                         </motion.h1>
                         <motion.p initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }} className="mt-6 text-lg text-[#7A6960] max-w-md font-light leading-relaxed">
                             I'm a Computer Science student, developer, designer, illustrator, and writer. I enjoy creating digital experiences, exploring ideas, and learning across different disciplines.
