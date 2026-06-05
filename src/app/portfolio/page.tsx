@@ -97,9 +97,9 @@ const projects = [
         tech: ["Next.js", "TypeScript", "AI Integration", "Career Planning", "Responsive Design"],
         link: "https://ai-career-platform-grxd-five.vercel.app/",
         images: [
-            "/images/aicareer.PNG",
-            "/images/aicareer1.PNG",
-            "/images/aicareer2.PNG"
+            "/images/aicareer.png",
+            "/images/aicareer1.png",
+            "/images/aicareer2.png"
         ]
     },
     {
@@ -110,9 +110,9 @@ const projects = [
         tech: ["React", "Progressive Web App", "Community Building", "Conversation Design", "Framer Motion"],
         link: "https://marrow-cards.vercel.app/",
         images: [
-            "/images/marrow.PNG",
-            "/images/marrow1.PNG",
-            "/images/marrow2.PNG"
+            "/images/marrow.png",
+            "/images/marrow1.png",
+            "/images/marrow2.png"
         ]
     },
     {
@@ -123,9 +123,9 @@ const projects = [
         tech: ["Figma", "User Research", "Service Marketplace", "Mobile Design", "Interactive Prototype"],
         link: "#",
         images: [
-            "/images/gidigo.PNG",
-            "/images/gidigo1.PNG",
-            "/images/gidigo3.PNG"
+            "/images/gidigo.png",
+            "/images/gidigo1.png",
+            "/images/gidigo3.png"
         ]
     },
     {
@@ -136,9 +136,9 @@ const projects = [
         tech: ["Website Redesign", "Bootstrap", "Responsive Design", "JavaScript", "User Experience"],
         link: "https://jirehexpertedge.com/",
         images: [
-            "/images/jireh.PNG",
-            "/images/jireh1.PNG",
-            "/images/jireh2.PNG"
+            "/images/jireh.png",
+            "/images/jireh1.png",
+            "/images/jireh2.png"
         ]
     },
     {
@@ -227,9 +227,9 @@ const projects = [
         tech: ["E-Learning Platform", "Student Portal", "Admin Dashboard", "Course Management", "Responsive Design"],
         link: "#",
         images: [
-            "/images/tcbc.PNG",
-            "/images/tcbc1.PNG",
-            "/images/tcbc2.PNG"
+            "/images/tcbc.png",
+            "/images/tcbc1.png",
+            "/images/tcbc2.png"
         ]
     }
 ];

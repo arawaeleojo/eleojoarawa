@@ -250,7 +250,7 @@ export default function Home() {
               transition={{ duration: 0.8, ease: "easeOut" }}
               className="text-4xl md:text-5xl lg:text-[3.5rem] xl:text-[4rem] font-bold tracking-tighter text-[#4A3623] leading-[1.1] w-full"
             >
-              Building Digital Experiences That People Enjoy Using.
+              Crafting Digital Experiences.
             </motion.h1>
 
             <motion.p
@@ -457,9 +457,9 @@ export default function Home() {
             <div className="lg:col-span-7 order-2 lg:order-1 w-full" data-aos="fade-right">
               <ImageSlider
                 images={[
-                  "/images/aicareer.PNG",
-                  "/images/aicareer1.PNG",
-                  "/images/aicareer2.PNG"
+                  "/images/aicareer.png",
+                  "/images/aicareer1.png",
+                  "/images/aicareer2.png"
                 ]}
                 altPrefix="AI Career Planner Showcase"
                 useAnchor={true}
@@ -495,9 +495,9 @@ export default function Home() {
             <div className="lg:col-span-7 w-full" data-aos="fade-left">
               <ImageSlider
                 images={[
-                  "/images/marrow.PNG",
-                  "/images/marrow1.PNG",
-                  "/images/marrow2.PNG"
+                  "/images/marrow.png",
+                  "/images/marrow1.png",
+                  "/images/marrow2.png"
                 ]}
                 altPrefix="Marrow Cards Showcase"
                 useAnchor={true}
@@ -511,9 +511,9 @@ export default function Home() {
             <div className="lg:col-span-7 order-2 lg:order-1 w-full" data-aos="fade-right">
               <ImageSlider
                 images={[
-                  "/images/gidigo.PNG",
-                  "/images/gidigo1.PNG",
-                  "/images/gidigo3.PNG"
+                  "/images/gidigo.png",
+                  "/images/gidigo1.png",
+                  "/images/gidigo3.png"
                 ]}
                 altPrefix="Gidigo Mobile App Interface"
                 useAnchor={true}
